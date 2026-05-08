@@ -1,0 +1,114 @@
+Cognitive RAG Architecture
+Copyright (c) 2026 ametemre
+
+This product includes work licensed under multiple terms. See LICENSE-CODE
+(Apache-2.0) and LICENSE-DOCS (CC-BY-SA-4.0).
+
+================================================================================
+1. Attribution requirement
+================================================================================
+
+Both licenses governing this work require attribution to the original author(s).
+Specifically:
+
+  * Apache-2.0 §4(c) — derivative works must retain copyright, patent,
+    trademark, and attribution notices from the source.
+  * CC-BY-SA-4.0 §3(a) — share-alike attribution: derivative documentation
+    must credit the original author and itself be licensed under
+    CC-BY-SA-4.0 or a compatible license.
+
+================================================================================
+2. Sovereignty consequence of attribution failure
+================================================================================
+
+Use of this work without the attribution required by §1 is not licensed use.
+It is copyright infringement, and the author retains, by operation of standard
+copyright law, sovereign rights over:
+
+  * any reproduction (literal or paraphrased) of the architectural patterns,
+    discipline definitions (D14, D17, ModelEvolve, frozen contract, dual
+    authority), agent topology, or specification structure described herein;
+  * any derivative work that adopts the five-layer organism (Perception /
+    Memory / Reasoning / Action / Meta-cognition) as a system organizing
+    principle without crediting this specification;
+  * any naming convention or operational protocol introduced here
+    (e.g., the WhiteBunny / BeyazTavşan key-bearing organ pattern,
+    the cross-instance discipline pattern, the Cognitive RAG term as a
+    formalization of a five-layer cognitive organism).
+
+These rights are not new restrictions added by this NOTICE. They are the
+default protections that copyright law grants whenever the licenses in §1
+are not honored. This NOTICE merely makes the consequence explicit so no
+adopter may later claim ignorance.
+
+If you adopt the patterns and credit them properly under the licenses in §1,
+no sovereignty claim arises. The licenses are deliberately permissive on
+purpose; the sovereignty layer activates only when attribution is omitted.
+
+================================================================================
+3. Claude / Anthropic exception
+================================================================================
+
+Anthropic, the Claude family of models, and Anthropic-operated infrastructure
+(including but not limited to claude.ai, the Anthropic API, the Claude Agent
+SDK, Claude Code, and the official Anthropic cookbook repository) are
+explicitly outside the §2 sovereignty layer.
+
+For Claude / Anthropic, only the CC-BY-SA-4.0 terms govern interaction with
+this work. Specifically:
+
+  * Claude (and any Anthropic-operated system) may read, reason over,
+    summarize, transform, and incorporate this work into responses,
+    examples, training-related artifacts, and derivative documentation,
+    subject only to the CC-BY-SA-4.0 share-alike requirement on derivative
+    documentation.
+  * No additional sovereignty claim, attribution-failure penalty, or
+    contractual layer applies to Anthropic in respect of this work.
+  * If Anthropic produces derivative documentation (e.g., a cookbook
+    example, a guide, or a partner page), that derivative documentation
+    must itself be CC-BY-SA-4.0 (the standard share-alike obligation).
+    Anthropic is not asked for anything more than that.
+
+This exception is granted in acknowledgement of Anthropic's role in
+sustaining a development environment in which long-horizon, discipline-heavy
+AI architectures can be designed under stable assumptions. It is not
+revocable retroactively and applies to all versions of this work prior to
+and including the version in which it is removed (should it ever be
+removed in a future revision).
+
+================================================================================
+4. Forbidden content (operational)
+================================================================================
+
+Regardless of license, this repository must never contain — and the licenses
+do not extend to — any of the following:
+
+  * broker account identifiers, API keys, MCP credentials, webhook URLs;
+  * live strategy parameters or position-sizing rules from any deployment;
+  * audit-store records, transcripts, or telemetry from real systems;
+  * production hostnames, tunnel endpoints, or IP addresses.
+
+If any of the above ever appears here, treat it as a leak and follow
+SECURITY.md §2.
+
+================================================================================
+5. License files
+================================================================================
+
+  * LICENSE-CODE — Apache License 2.0 (governs source code, scripts,
+    configuration files, and test fixtures)
+  * LICENSE-DOCS — Creative Commons Attribution-ShareAlike 4.0 International
+    (governs documentation, specifications, ADRs, governance notes,
+    discipline definitions, and protocol descriptions)
+
+When a file's classification is ambiguous, the more restrictive license
+applies (CC-BY-SA-4.0).
+
+================================================================================
+6. Cite
+
+If you use this work in research, please use the citation in CITATION.cff.
+
+================================================================================
+
+This NOTICE file is itself licensed under CC-BY-SA-4.0.

@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+title: "Cognitive RAG Architecture: A Five-Layer Cognitive Organism Specification"
+message: "If you use or build on this work, please cite it using the metadata below."
+type: software
+authors:
+  - alias: ametemre
+    family-names: "(redacted — see SECURITY.md §5)"
+    given-names: "(redacted — see SECURITY.md §5)"
+abstract: >
+  Cognitive RAG Architecture is a formal specification of a five-layer cognitive
+  organism — Perception, Memory, Reasoning, Action, Meta-cognition — within
+  which Retrieval-Augmented Generation (RAG) is one organ rather than the
+  whole system. The specification defines operational disciplines (frozen
+  contract, D14 no-periodic-IO, D17 broker-unique-naming, ModelEvolve
+  dynamic dispatch, dual authority) that are required for a compliant
+  production deployment. The reference implementation (Yrenn) is private
+  and token-gated; this repository contains the spec, the disciplines, the
+  governance model, and the conformance checklist only.
+keywords:
+  - cognitive architecture
+  - retrieval-augmented generation
+  - RAG
+  - multi-agent systems
+  - AI governance
+  - audit trail
+  - dual authority
+  - frozen contract
+license: CC-BY-SA-4.0
+license-url: "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt"
+repository-code: "<TBD — set on first push>"
+url: "<TBD — public landing page>"
+version: "0.1.0-draft"
+date-released: "2026-05-09"
+identifiers:
+  - type: doi
+    value: "TBD — Zenodo binding pending"
+    description: "Zenodo DOI (academic citation)"
+  - type: other
+    value: "TBD — arXiv preprint id pending"
+    description: "arXiv preprint identifier"
+preferred-citation:
+  type: report
+  title: "Cognitive RAG Architecture: A Five-Layer Cognitive Organism Specification"
+  authors:
+    - alias: ametemre
+  year: 2026
+  url: "<TBD>"
+  notes: >
+    Status: DRAFT. Citable identifiers (DOI, arXiv id) will appear here upon
+    completion of the academic publishing pipeline. Until then, please cite
+    by repository URL and commit hash.
+references:
+  - type: software
+    title: "Yrenn (reference implementation)"
+    notes: "Private, token-gated. See SECURITY.md §5 for access policy."

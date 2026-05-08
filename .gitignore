@@ -1,0 +1,40 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build / output
+*.aux
+*.log
+*.out
+*.toc
+build/
+dist/
+node_modules/
+
+# Local working files
+.local/
+scratch/
+draft-*.md
+
+# IP guard — never commit
+**/secrets/
+**/credentials/
+*.key
+*.pem
+*.env
+.env.*
+!.env.example
+
+# Yrenn IP guard (defense in depth — should never appear here, but if a tool ever
+# generates these by mistake, this prevents the commit)
+**/audit_store_*
+mt4_yrenn_*
+mt5_yrenn_*
+*broker_account*
+*webhook_url*
