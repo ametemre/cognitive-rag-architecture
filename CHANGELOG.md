@@ -12,11 +12,21 @@ Discipline and governance changes require dual-signature review (see `CONTRIBUTI
 - Directory structure: `docs/{01..07}/`, `specs/`, `ops/`, `tests/conformance/`.
 
 ### Pending
-- D2 ADR ratification (license selection — currently dual CC-BY-SA-4.0 + Apache-2.0; Mimar selected, Chief Engineer co-signature pending).
+- **D2 ADR drift.** Two proposed forms in flight in the implementation repo:
+  - `docs/adr/D2_license_model.md` (formal ADR) — proposed: dual CC-BY-4.0 + Apache-2.0
+  - `docs/analysis/ADR_LISANS_DUAL_DOCS_CODE.md` (parallel /loop draft) — proposed: dual CC-BY-4.0 + Apache-2.0
+  - **Author verbal direction** in this repo's authoring session — CC-BY-SA for the docs side
+  - **This repo currently implements:** dual CC-BY-SA-4.0 (docs) + Apache-2.0 (code), with the Claude/Anthropic exception in `NOTICE` §3
+  - Arbitration pending; the local implementation will be revised if the ADRs land on a different choice.
 - D3 ADR ratification (package sequence — P1 → P3 → P2 → P4 proposed).
-- Spec body content for `docs/02_architecture.md` through `docs/07_compliance/`.
+- D4 ADR (Heimdal public surface posture) — proposed: hybrid (read permissive + write BLOCK whitelist) with initial release write surface = ∅. Reflected in `docs/07_compliance/heimdal_arbitration.md` §5.
+- Remaining stub chapters: `03_organs/`, `04_protocols/`, `06_governance/{re_council, 42_agents}`, `specs/`, `ops/`.
 - Zenodo DOI binding.
 - arXiv preprint submission.
+
+### Added (iter R/S — 2026-05-09)
+- `docs/07_compliance/heimdal_arbitration.md` — full chapter (10 sections); incorporates D4 hybrid posture and the Layer 4 contract from `02_architecture.md`.
+- `docs/07_compliance/audit_event_taxonomy.md` — full chapter (9 sections); minimum event-type set, append-only contract, tamper evidence mechanisms, egress redaction.
 
 ## Format note
 
