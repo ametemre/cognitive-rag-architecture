@@ -196,7 +196,7 @@ Each layer is justified by a concrete failure mode that emerges if it is collaps
 | Reasoning ⊕ Action | "The model decided to send the order" — no arbitration → compliance failure |
 | Action ⊕ Meta-cognition | Self-monitoring on the same path that takes side effects → blind spots correlate with traffic spikes |
 
-These are not theoretical. The reference implementation (Yrenn) has audit-trail evidence for each.
+These are not theoretical. The reference implementation (Yrenn) has engineering-layer evidence for each. That is not the same as live-safety proof: see `docs/08_research/post_reward.md` §6 (evidence-gated maturity). Do not report flow-completion as safety.
 
 ## 10. Why arbitration is last (and not first)
 
@@ -214,7 +214,8 @@ The arbitration organ is therefore at Layer 4, between Reasoning and side effect
 - **Not a pipeline.** Information flows up *and* down; pipelines are unidirectional.
 - **Not a replacement for ACT-R / SOAR / CoALA.** Those are theoretical models of cognition. This is an *operational* spec for production systems. They share the five-layer skeleton; they differ in what they take as load-bearing.
 - **Not Yrenn.** Yrenn is *a* reference implementation; the architecture is independent of it.
+- **Not a replacement for the PRAA constraint stack.** The five layers say what kind of work is happening. The seven post-reward constraints in `docs/08_research/post_reward.md` say what must still be true for that work to be trustworthy. They compose; they do not compete.
 
 ---
 
-*This chapter is normative. Every other discipline, governance rule, and protocol in this spec is downstream of these five layers and their contracts.*
+*This chapter is normative. Every other discipline, governance rule, and protocol in this spec is downstream of these five layers and their contracts. Post-reward claims (PRAA) are additionally downstream of `docs/08_research/post_reward.md`.*

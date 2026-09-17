@@ -71,6 +71,17 @@ Mark each item ✅ / ❌ / N/A in your own conformance report. Where N/A, justif
 - [ ] Append-only on disk; in-place mutation is a non-conformance.
 - [ ] Audit replay can reconstruct any past decision from `evidence_summary` + `Recommendation` + `ActionRecord`.
 
+## Post-reward overlay (PRAA) — if claimed
+
+Skip this section unless the deployment claims Post-Reward / PRAA alignment (`docs/08_research/post_reward.md`). Cognitive RAG Architecture conformance does not require it; PRAA conformance does.
+
+- [ ] No reward function sits on the Action dispatch path (metrics at Layer 5 are observations, not selectors).
+- [ ] Maturity claims distinguish engineering-green (tests, node kinds, LOC) from live-safety evidence (verdicts actually emitted, features actually enabled).
+- [ ] Flow-completion percentages are not reported as safety maturity.
+- [ ] Constitutional veto paths exist, and their live-enabled state is disclosed (code-complete-but-disabled is reported as disabled).
+- [ ] Each of the seven PRAA constraints is traceable to a spec home; none is "implemented as a prompt".
+- [ ] Unattributed generation cannot become a Layer 4 PASS without an explicit policy that names the unattributed remainder.
+
 ## Reporting your conformance
 
 If you publish a conformance report:

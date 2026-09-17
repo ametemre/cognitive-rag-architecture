@@ -7,6 +7,7 @@ Thank you for your interest in this specification. Contributions to the **spec, 
 | Category | Where | Review |
 |---|---|---|
 | Spec clarification | `docs/`, `specs/` | Single-author review acceptable |
+| PRAA / research overlay mapping | `docs/08_research/` | Single-author review acceptable unless it rewrites a discipline definition |
 | Discipline refinement (D14, D17, ModelEvolve, frozen contract, dual authority) | `docs/05_disciplines/` | **Dual signature required** |
 | Governance change (authority model, RE Council, agent topology) | `docs/06_governance/` | **Dual signature required** |
 | Conformance checklist additions | `tests/conformance/` | Single-author + RE Council notification |

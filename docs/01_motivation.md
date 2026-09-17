@@ -27,6 +27,8 @@ If you collapse retrieval, ranking, decision, side-effect, and self-monitoring i
 
 If you separate them — five layers, contracts between layers, refusal as a first-class outcome at Layer 4, drift detection at Layer 5 — you get a system that can answer those questions on demand.
 
+Separation is necessary and not sufficient. A system that still *steers* Layer 4 with a reward scalar will mutate the measurement until the scalar looks healthy (classical reward hacking, in linguistic-agent clothing). The published companion paper names the alternative **Post-Reward Agent Architecture**: constitution, verdict, evidence, and scope instead of reward-as-organiser. Mapping: `docs/08_research/post_reward.md`.
+
 The cost of separation is upfront discipline. The cost of *not* separating is the rewrite in step 5 above.
 
 ## Why this is published as a spec, not as code
@@ -57,6 +59,7 @@ It is **not** for:
 |---|---|
 | The architecture itself | `02_architecture.md` |
 | Why RAG is one organ, not the system | `02_architecture.md` §4-5 |
+| Why reward is not the organiser (PRAA overlay) | `08_research/post_reward.md` |
 | The disciplines that make a deployment survive | `05_disciplines/` |
 | The governance that prevents drift | `06_governance/` |
 | The audit / arbitration posture | `07_compliance/` |
