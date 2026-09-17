@@ -14,6 +14,7 @@
 | `docs/05_disciplines/` | 4 | ✅ Filled |
 | `docs/06_governance/` | 3 | ✅ Filled |
 | `docs/07_compliance/` | 2 | ✅ Filled |
+| `docs/08_research/` | 2 | ✅ PRAA overlay + Cursor analysis agent prompt |
 | `docs/_roadmap/COMPLETION_ROADMAP.md` | 1 | ✅ Filled |
 | `specs/` | 2 | ✅ Filled |
 | `ops/` | 3 | ✅ Filled |
@@ -21,7 +22,7 @@
 | `reference-implementation/yrenn-pointer.md` | 1 | ✅ Filled |
 | `tests/conformance/checklist.md` | 1 | ✅ Filled |
 
-**Total markdown files:** 30 (no stubs remaining).
+**Total markdown files:** 33 (no stubs remaining).
 
 ## Discipline gates
 
@@ -33,6 +34,20 @@
 | License files present | ✅ `LICENSE-CODE` (Apache-2.0) + `LICENSE-DOCS` (CC-BY-SA-4.0) + `NOTICE` |
 | Conformance checklist references | ✅ Each chapter ends with conformance checks |
 | `coregraph.io.v1` immutability claim | ✅ Documented as additive-only |
+
+## Research record (post-F7)
+
+The companion paper is published. This spec now binds to it without copying operational data:
+
+| Item | Value |
+|---|---|
+| Paper | *Post-Reward Agent Architecture: A Constitutional Evidence-Gated CognitiveRAG Framework* v2.0.0 |
+| ResearchGate | DOI 10.13140/RG.2.2.34722.80325 · publication/404714526 |
+| Zenodo | 10.5281/zenodo.20722719 |
+| Overlay chapter | `docs/08_research/post_reward.md` |
+| Agent prompt (Cursor-open packs) | `docs/08_research/cursor_analysis_agent_prompt.md` |
+| Cursor data-use grant | `NOTICE` §3b (Architect declaration 2026-09-17; extended to errata / related work / mutation–behaviour packs) |
+| Evidence language | Engineering-green ≠ live-safety (paper re-baseline 2026-06-16) |
 
 ## Open gates (HIGH blast — STOP)
 
@@ -65,7 +80,7 @@ working tree: clean after F7 commit
 5. **K2 signature.** Architect + Engineer co-sign public-push ADR.
 6. **First push.** `git remote add` + `git push -u origin main`. *Single irreversible action.*
 7. **Settings — features.** Issues / Discussions / Wiki / Projects → off. Branch protection enabled on `main`.
-8. **Zenodo binding.** DOI reserved against the public repo.
+8. **Zenodo binding.** DOI reserved against the public *spec* repo (distinct from the companion paper's existing Zenodo DOI).
 9. **arXiv preprint** (later sprint; endorsement required).
 
 ## What this roadmap deliberately did not do

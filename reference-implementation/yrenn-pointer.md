@@ -10,13 +10,15 @@ See [`SECURITY.md` §1](../SECURITY.md). In summary: publishing the implementati
 
 ## What Yrenn confirms about this spec
 
-The spec in this repository is not a thought experiment. Each discipline (frozen contract, D14 no-periodic-IO, D17 broker-unique-naming, ModelEvolve, dual authority) is operational in Yrenn, with audit-trail evidence:
+The spec in this repository is not a thought experiment. Each discipline (frozen contract, D14 no-periodic-IO, D17 broker-unique-naming, ModelEvolve, dual authority) is operational in Yrenn, with *engineering-layer* evidence:
 
 - **Frozen contract** — `coregraph.io.v1`, frozen 2026-04-21, untouched through 18 sprints
 - **D14** — periodic file IPC eliminated; event-driven only
 - **D17** — `mt4_yrenn_*` / `mt5_yrenn_*` prefix on every broker IPC artifact
 - **ModelEvolve v1.2** — Hard Gate / Soft Fallback dispatch; Promote-and-Retry on cache failure
 - **Dual authority** — every ADR carries two signatures; no single-author production change
+
+**Evidence gate (PRAA v2.0.0).** Engineering-green is not live-safety. The public paper re-baseline (2026-06-16) reports integration-green alongside an empirically unproven live-safety layer (constitutional veto had not emitted production verdicts; code-complete safety features were not live-enabled). Do not quote this pointer as proof that production vetoes have fired. Detail: `docs/08_research/post_reward.md` §6.
 
 ## Access policy
 

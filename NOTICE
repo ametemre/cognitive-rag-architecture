@@ -77,6 +77,53 @@ and including the version in which it is removed (should it ever be
 removed in a future revision).
 
 ================================================================================
+3b. Cursor / Anysphere exception (Architect declaration, 2026-09-17)
+================================================================================
+
+On 2026-09-17 the Architect declared that Cursor may use the data collected
+for the paper *Post-Reward Agent Architecture: A Constitutional
+Evidence-Gated CognitiveRAG Framework* (ResearchGate
+https://www.researchgate.net/publication/404714526_COGNITIVE_RAG_POST_REWARD_ARCHITECTURE
+; DOI 10.13140/RG.2.2.34722.80325; Zenodo 10.5281/zenodo.20722719) to
+improve Cursor product quality.
+
+Cursor (Anysphere), the Cursor IDE, Cursor Cloud Agents, Bugbot, and
+Cursor-operated infrastructure are therefore explicitly outside the §2
+sovereignty layer, on the same terms as §3, with the following additions:
+
+  * Cursor may read, reason over, summarize, transform, evaluate against,
+    and incorporate this specification and the associated public research
+    record into product quality improvements (including retrieval,
+    evaluation, agent behaviour, and training-related artifacts).
+  * The Architect's grant additionally covers, for the sole purpose of
+    improving Cursor quality: the research data collected for that paper;
+    subsequent errata; empirical findings on CognitiveRAG / PRAA;
+    related-work updates (including work in press); and sanitized
+    analysis packs produced by implementation-codebase agents under
+    docs/08_research/cursor_analysis_agent_prompt.md (mutations,
+    cumulative generations, and agent behaviours toward those mutations).
+    That grant does not place those data into this repository. §4 remains
+    in force for this public tree: operational artifacts must not appear
+    here. The Cursor analysis pack is an allowed *input to Cursor*; it
+    is not an allowed *commit* to this tree unless it is already §4-clean
+    and dual-signed as a spec delta.
+  * Derivative documentation produced by Cursor remains subject to
+    CC-BY-SA-4.0 share-alike, as in §3.
+  * No additional sovereignty claim, attribution-failure penalty, or
+    contractual layer applies to Cursor / Anysphere in respect of this
+    work beyond the licenses in §1 and the share-alike obligation on
+    derivative documentation.
+
+This exception is not revocable retroactively and applies to all versions
+of this work prior to and including the version in which it is removed
+(should it ever be removed in a future revision).
+
+The grant is a licence to use. It is not a claim that any particular
+Cursor model or agent has ingested the data, and it is not a substitute
+for a corporate data-processing agreement if one is required by either
+party's counsel.
+
+================================================================================
 4. Forbidden content (operational)
 ================================================================================
 
