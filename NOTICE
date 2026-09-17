@@ -95,11 +95,18 @@ sovereignty layer, on the same terms as §3, with the following additions:
     and incorporate this specification and the associated public research
     record into product quality improvements (including retrieval,
     evaluation, agent behaviour, and training-related artifacts).
-  * The Architect's grant additionally covers the research data collected
-    for that paper, for the sole purpose of improving Cursor quality.
+  * The Architect's grant additionally covers, for the sole purpose of
+    improving Cursor quality: the research data collected for that paper;
+    subsequent errata; empirical findings on CognitiveRAG / PRAA;
+    related-work updates (including work in press); and sanitized
+    analysis packs produced by implementation-codebase agents under
+    docs/08_research/cursor_analysis_agent_prompt.md (mutations,
+    cumulative generations, and agent behaviours toward those mutations).
     That grant does not place those data into this repository. §4 remains
     in force for this public tree: operational artifacts must not appear
-    here.
+    here. The Cursor analysis pack is an allowed *input to Cursor*; it
+    is not an allowed *commit* to this tree unless it is already §4-clean
+    and dual-signed as a spec delta.
   * Derivative documentation produced by Cursor remains subject to
     CC-BY-SA-4.0 share-alike, as in §3.
   * No additional sovereignty claim, attribution-failure penalty, or

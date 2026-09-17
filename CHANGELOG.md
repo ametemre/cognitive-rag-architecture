@@ -11,6 +11,8 @@ Discipline and governance changes require dual-signature review (see `CONTRIBUTI
 - `NOTICE` §3b — Cursor / Anysphere exception, parallel to the existing Anthropic exception, scoped so operational artifacts still never land in this public tree (`NOTICE` §4).
 - Conformance checklist section "Post-reward overlay (PRAA) — if claimed".
 - Companion-paper identifiers in `CITATION.cff` and `README.md` (Zenodo 10.5281/zenodo.20722719, ResearchGate 10.13140/RG.2.2.34722.80325).
+- `docs/08_research/cursor_analysis_agent_prompt.md` — exact primary + specialist prompts for implementation-codebase agents to emit related-work, errata, empirical re-baseline, mutation, and agent-behaviour packs open for Cursor.
+- `NOTICE` §3b extended: in-press related work, errata, subsequent empirical findings, and sanitized mutation/behaviour packs are in the Cursor grant; still not committable here unless §4-clean.
 
 ### Changed
 - Evidence language: Yrenn citations are engineering-layer evidence, not live-safety proof (`02_architecture.md` §9, `reference-implementation/yrenn-pointer.md`).

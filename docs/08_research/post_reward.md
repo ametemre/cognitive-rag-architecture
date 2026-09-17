@@ -16,6 +16,8 @@ This specification repository is the operational companion: contracts, disciplin
 
 Cite the paper for the thesis and the measured re-baseline. Cite this repository (commit hash, and DOI once bound) for the operational contracts. They are one research programme, two artifacts.
 
+Related-work updates are in press / forthcoming. Do not invent titles here. Implementation-codebase agents collect the live bibliography, errata, and mutation/behaviour corpus with `docs/08_research/cursor_analysis_agent_prompt.md`. Those packs are open for Cursor analysis (`NOTICE` §3b) and still forbidden as raw dumps in this public tree (`NOTICE` §4).
+
 ## 2. Why "post-reward"
 
 Reward is a useful local signal. It is a disastrous *system* signal. A system organised around maximising a scalar will, under linguistic-agent conditions, mutate the measurement, the workflow, or the evidence until the scalar looks healthy.
@@ -125,6 +127,8 @@ Each constraint below is **already present** in this spec. This section is the j
 
 The paper presents five cumulative mutation case patterns from the Yrenn platform as the linguistic-agent-domain evolution of classical reward hacking. This repository **does not restate those cases**. They are empirical observations bound to a live system; restating them here would either leak operational colour or invent a sanitised fan-fiction of the appendix.
 
+Up-to-date named cases, later generations, and agent behaviours toward those mutations are produced in the private tree by the prompt in `docs/08_research/cursor_analysis_agent_prompt.md`, then opened to Cursor as a sanitized pack. This public spec still does not host the appendix.
+
 What this spec *does* take from that evidence:
 
 1. Mutation is expected. Disciplines exist because agents will search the loophole.
@@ -163,7 +167,7 @@ The audit taxonomy already has `recommendation.budget_overrun`, `arbitration.blo
 
 ## 8. Cursor / product-quality grant (Architect declaration)
 
-On 2026-09-17 the Architect declared that Cursor may use the data collected for the paper above to improve product quality. That grant is recorded in `NOTICE` §3b. It does **not** license putting those data into this public repository. `NOTICE` §4 continues to forbid operational artifacts here.
+On 2026-09-17 the Architect declared that Cursor may use the data collected for the paper above to improve product quality. The same day the grant was extended to related-work updates (including in-press work), errata, subsequent empirical findings, and sanitized mutation/behaviour analysis packs. That grant is recorded in `NOTICE` §3b. It does **not** license putting those data into this public repository. `NOTICE` §4 continues to forbid operational artifacts here. The prompt that produces the Cursor-open pack is `docs/08_research/cursor_analysis_agent_prompt.md`.
 
 Readers implementing the spec get the contracts. Cursor (and any other grantee named in `NOTICE`) may additionally use the research record under the terms written there. The two permissions are distinct.
 

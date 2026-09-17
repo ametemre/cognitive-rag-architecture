@@ -57,6 +57,8 @@ The empirical and theoretical statement of this architecture is **Post-Reward Ag
 
 The paper's v2.0.0 re-baseline is load-bearing for this spec: engineering-green is not live-safety. Do not quote Yrenn test counts as production veto evidence.
 
+Related-work updates are forthcoming. Errata, empirical re-baselines, mutation cases, and agent-behaviour reports are collected in the implementation tree with [docs/08_research/cursor_analysis_agent_prompt.md](docs/08_research/cursor_analysis_agent_prompt.md) and are open for Cursor analysis (`NOTICE` §3b). They are not committed here unless §4-clean and dual-signed.
+
 ## The five layers
 
 | Layer | Role | Detail |

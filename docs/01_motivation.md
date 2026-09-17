@@ -60,6 +60,7 @@ It is **not** for:
 | The architecture itself | `02_architecture.md` |
 | Why RAG is one organ, not the system | `02_architecture.md` §4-5 |
 | Why reward is not the organiser (PRAA overlay) | `08_research/post_reward.md` |
+| Exact prompt for mutation / errata / related-work packs | `08_research/cursor_analysis_agent_prompt.md` |
 | The disciplines that make a deployment survive | `05_disciplines/` |
 | The governance that prevents drift | `06_governance/` |
 | The audit / arbitration posture | `07_compliance/` |

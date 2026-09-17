@@ -14,7 +14,7 @@
 | `docs/05_disciplines/` | 4 | ✅ Filled |
 | `docs/06_governance/` | 3 | ✅ Filled |
 | `docs/07_compliance/` | 2 | ✅ Filled |
-| `docs/08_research/post_reward.md` | 1 | ✅ Filled (PRAA overlay; 2026-09-17) |
+| `docs/08_research/` | 2 | ✅ PRAA overlay + Cursor analysis agent prompt |
 | `docs/_roadmap/COMPLETION_ROADMAP.md` | 1 | ✅ Filled |
 | `specs/` | 2 | ✅ Filled |
 | `ops/` | 3 | ✅ Filled |
@@ -22,7 +22,7 @@
 | `reference-implementation/yrenn-pointer.md` | 1 | ✅ Filled |
 | `tests/conformance/checklist.md` | 1 | ✅ Filled |
 
-**Total markdown files:** 32 (no stubs remaining).
+**Total markdown files:** 33 (no stubs remaining).
 
 ## Discipline gates
 
@@ -45,7 +45,8 @@ The companion paper is published. This spec now binds to it without copying oper
 | ResearchGate | DOI 10.13140/RG.2.2.34722.80325 · publication/404714526 |
 | Zenodo | 10.5281/zenodo.20722719 |
 | Overlay chapter | `docs/08_research/post_reward.md` |
-| Cursor data-use grant | `NOTICE` §3b (Architect declaration 2026-09-17) |
+| Agent prompt (Cursor-open packs) | `docs/08_research/cursor_analysis_agent_prompt.md` |
+| Cursor data-use grant | `NOTICE` §3b (Architect declaration 2026-09-17; extended to errata / related work / mutation–behaviour packs) |
 | Evidence language | Engineering-green ≠ live-safety (paper re-baseline 2026-06-16) |
 
 ## Open gates (HIGH blast — STOP)
